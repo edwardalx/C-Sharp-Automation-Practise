@@ -1,0 +1,8 @@
+root = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+
+# Decision: test names use underscores to read as behaviour (Method_Condition_Expected).
+dotnet_diagnostic.CA1707.severity = none
